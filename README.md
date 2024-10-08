@@ -67,6 +67,8 @@ This software has been developed to support teams in delivering software solutio
 
 * **Documentation on How to Use Our Software**: This documentation provides a comprehensive guide to effectively use our software, including step-by-step instructions, tips, and best practices.
 
+* **ChatGPT Suggestions for PMO Based on New Predictions**: This feature utilizes AI to provide tailored suggestions based on newly generated project predictions using PMO metric (Pessimistic, Realistic, and Optimistic). By analyzing the different scenarios, the AI can recommend actionable strategies to address potential challenges and leverage opportunities.
+
 ## NFR-s we value the most
 
 * **Response Time**: Response time is a metric that measures the duration it takes for a system to respond to user requests. In the context of software applications, a fast response time is crucial for enhancing the user experience, as it directly impacts user satisfaction and operational efficiency. Optimal response times can lead to increased productivity and reduced user frustration, which are essential for client retention and engagement.
