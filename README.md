@@ -81,8 +81,6 @@ This software has been developed to support teams in delivering software solutio
 
 ## Stakeholders
 
-Here are short pitch-like descriptions for each stakeholder to spark their interest in your software:
-
 **Project Managers**: "Our software empowers project managers with accurate cost and time estimations, ensuring efficient resource allocation and streamlined project delivery. Make informed decisions and boost your team's productivity with data-driven insights."
 
 **Development Teams**: "With our software, development teams can access precise project estimates, enabling them to manage workloads effectively and meet deadlines. Enhance collaboration and clarity in your project planning today!"
