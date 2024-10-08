@@ -78,3 +78,19 @@ This software has been developed to support teams in delivering software solutio
 * **Security**: Security refers to the measures and protocols implemented to protect a software system from unauthorized access, data breaches, and various cyber threats. It is a fundamental non-functional requirement that ensures the confidentiality, integrity, and availability of data and system resources.
 
 * **Ease of Use**: Ease of use refers to how intuitively and conveniently users can interact with a software application. It encompasses the design, layout, and functionality that facilitate a smooth user experience, enabling users to accomplish their tasks efficiently without extensive training or technical knowledge.
+
+## Technologies
+
+* **JavaScript**
+* **TypeScript**
+* **Next.JS**
+* **TailwindCSS**
+* **ShadeCDN**
+* **LaunchDarkly**
+* **Auth0**
+* **Vercel**
+* **SupaBase**
+* **Microsoft Planner**
+* **Microsoft Project**
+* **Jira**
+* **Singe Page Aplication**
