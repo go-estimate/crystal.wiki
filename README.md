@@ -1,4 +1,4 @@
-# Software for Estimating Software Project Development
+# Software for Estimating Software Project Delivery
 ## Description
 This software has been developed to support teams in delivering software solutions during the process of estimating the time, resources, and costs required for development. By utilizing historical data and expert input, the software enables accurate and adaptable estimates for various projects.
 ## Problems Addressed
