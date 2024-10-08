@@ -30,7 +30,7 @@ This software has been developed to support teams in delivering software solutio
 
 * **Providing Comprehensive Estimates in One Place**: It allows users to view all relevant information about estimates in one platform, increasing efficiency and reducing confusion. A centralized access to information improves coordination among team members.
 
-## Functions we offer
+## Features we offer
 * **Integration with People/Resource Databases**: This feature allows the software to connect with databases that contain information about available team members and resources, such as Targetik or Excel. By integrating these databases, the software can assess team capacity, assign the right individuals to tasks, and ensure that the necessary resources are allocated efficiently for the project, optimizing resource management and workload distribution.
 
 * **Adding New People or Using Existing Ones from the Database**: This feature allows users to either add new team members to the project or select from existing personnel stored in the resource database. By leveraging this functionality, project managers can efficiently allocate human resources based on skill sets, availability, and past performance. It simplifies the process of forming teams by ensuring the right people are assigned to the right tasks, improving project planning and execution.
