@@ -79,7 +79,7 @@ This software has been developed to support teams in delivering software solutio
 
 * **Ease of Use**: Ease of use refers to how intuitively and conveniently users can interact with a software application. It encompasses the design, layout, and functionality that facilitate a smooth user experience, enabling users to accomplish their tasks efficiently without extensive training or technical knowledge.
 
-##Stakeholders
+## Stakeholders
 
 Here are short pitch-like descriptions for each stakeholder to spark their interest in your software:
 
