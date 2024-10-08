@@ -79,6 +79,22 @@ This software has been developed to support teams in delivering software solutio
 
 * **Ease of Use**: Ease of use refers to how intuitively and conveniently users can interact with a software application. It encompasses the design, layout, and functionality that facilitate a smooth user experience, enabling users to accomplish their tasks efficiently without extensive training or technical knowledge.
 
+##Stakeholders
+
+Here are short pitch-like descriptions for each stakeholder to spark their interest in your software:
+
+**Project Managers**: "Our software empowers project managers with accurate cost and time estimations, ensuring efficient resource allocation and streamlined project delivery. Make informed decisions and boost your team's productivity with data-driven insights."
+
+**Development Teams**: "With our software, development teams can access precise project estimates, enabling them to manage workloads effectively and meet deadlines. Enhance collaboration and clarity in your project planning today!"
+
+**Product Owners**: "Gain confidence in your product roadmap! Our software provides reliable estimates that align with business goals, helping product owners prioritize features and make informed decisions that drive success."
+
+**Finance Teams**: "Transform budgeting with our software’s accurate cost estimations. By forecasting expenses reliably, finance teams can manage resources better and enhance financial planning for projects, reducing the risk of budget overruns."
+
+**Executives/Leadership**: "Elevate your strategic decision-making with comprehensive insights from our software. It provides high-level overviews of project viability and resource allocation, enabling leaders to align initiatives with business objectives."
+
+**Clients/Customers**: "Experience transparency like never before! Our software generates detailed project estimates, ensuring clients understand timelines and costs. Build trust and foster collaboration through clear communication and insights."
+
 ## Technologies
 
 * **JavaScript**
