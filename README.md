@@ -103,4 +103,5 @@ This software has been developed to support teams in delivering software solutio
 * **Microsoft Planner**
 * **Microsoft Project**
 * **Jira**
+* **Targetik**
 * **Singe Page Aplication**
