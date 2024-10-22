@@ -102,6 +102,6 @@ This software has been developed to support teams in delivering software solutio
 * **SupaBase**
 * **Microsoft Planner**
 * **Microsoft Project**
-* **Jira**fdsafadf
+* **Jira**
 * **Tagetik**
 * **Singe Page Aplication**
